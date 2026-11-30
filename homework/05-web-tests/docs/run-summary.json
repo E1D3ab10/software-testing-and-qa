@@ -1,0 +1,25 @@
+{
+  "verified_at": "2026-11-30T19:56:30.626370+03:00",
+  "site": "http://www.uitestingplayground.com",
+  "tasks": [
+    "Text Input",
+    "AJAX Data",
+    "Sample App"
+  ],
+  "command": "python -m pytest -q --junitxml=docs/junit.xml",
+  "environment": [
+    "Base.URL=http://www.uitestingplayground.com",
+    "Python=3.14.10",
+    "Browser=chromium"
+  ],
+  "allure": {
+    "failed": 0,
+    "broken": 0,
+    "skipped": 0,
+    "passed": 11,
+    "unknown": 0,
+    "total": 11
+  },
+  "screenshots_attached": 11,
+  "pytest_exit_code": 0
+}
